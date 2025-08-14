@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, intial-scale=1.0">
+        <title>HomePage</title>
+    </head>
+    <body>
+        <form method="post">
+            {% csrf_token %}
+            <label for="age">Enter Your age: </label>
+            <input type="text" id="age" name="age" value="" required>
+            <button type="submit">Check Age</button>
+
+        </form>
+        {% if age is not None %}
+             <p>Enter your Age:{{ age }} </p>
+           {% if age >=18 %}
+             <p>You are an adult</p>
+           {% else %}
+             <p>you are not adult</p>
+           {% endif %}
+        {% endif %}
+
+    </body>
+
+</html>

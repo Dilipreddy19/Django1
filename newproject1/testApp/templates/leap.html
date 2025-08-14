@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, intial-scale=1.0">
+        <title>HomePage</title>
+    </head>
+    <body>
+      <h1>{{Year}}</h1>
+      <p> Leap Years</p>
+      <ul>
+          {% for number in list %}
+              {% if number|divisibleby:4 %}
+                 <li>{{ number }}</li>
+              {% endif %}
+            {% endfor %}
+            
+        </ul>
+    </body>
+
+</html>

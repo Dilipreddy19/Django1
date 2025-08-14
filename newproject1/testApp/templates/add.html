@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, intial-scale=1.0">
+        <title>HomePage</title>
+    </head>
+    <body>
+       <form method="post">
+        {% csrf_token %}
+        <lable for="number">Enter numb1: </lable>
+        <input type="text" id="number", name="number" required>
+        <label for="number">Enter numb2: </label>
+        <input type="text" id="number" name="number" required>
+        <button type="submit">Add</button>
+
+       </form>
+       {% if result is not None%}
+          <p>Total Number is: {{result}}</p>
+        
+        {% endif %}
+    </body>
+
+</html>
